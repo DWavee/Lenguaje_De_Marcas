@@ -3,13 +3,34 @@
     box-sizing: border-box;
 }
 
+/*TIPOGRAFÍAS*/
+@font-face {
+    font-family: "Poor Richard";
+    src: url("../assets/media/fonts/poor-richard.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Exo 2";
+    src: url("../assets/media/fonts/Exo2-Regular.ttf") format("truetype");
+}
+/*----------*/
+
 body {
-    font-family: system-ui, sans-serif;
+    font-family: var(--fuente-texto);
     color: var(--color-texto);
     background-color: var(--color-fondo);
     line-height: 1.5;
     margin: 0;
 }
+
+body {
+    font-family: var(--fuente-texto);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--fuente-titulos);
+}
+
 
 img, video {
     display: block;
@@ -17,8 +38,11 @@ img, video {
     height: auto;
 }
 
+
 /*Variables*/
 :root {
+    --fuente-titulos: "Poor Richard", serif;
+    --fuente-texto: "Exo 2", sans-serif;
     --espacio: 1rem;
     --radio: 0.5rem;
 }
@@ -26,22 +50,27 @@ img, video {
 
 /*Modo claro*/
 :root {
-    --color-texto: #e42b2b;
-    --color-fondo: #01e73b;
-    --color-superficie: #f1e203; /*Fondo2*/
-    --color-enlace: #0803ff;
+    --color-texto: #302630;
+    --color-fondo: #FFF7F9;
+    --color-superficie: #ffffff; /*Fondo2*/
+    --color-enlace: #ff25b6;
+    --color-borde: #000000;
+    --color-secundario: #ff0000;
 }
 
 /*Modo oscuro*/
-:root {
-    color-scheme: light dark;
-    @media (prefers-color-scheme: dark) {
-        :root {
-            --color-texto: #x;
-            --color-fondo: #x;
-            --color-superficie: #x; /*Fondo2*/
-            --color-enlace: #x;        
-        }
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-texto: #F5EAF0;
+        --color-fondo: #1a1a1a;
+        --color-superficie: #ff25b6; /*Fondo2*/
+        --color-enlace: #F08BAD;     
+        --color-borde: #F5EAF0;
+        --color-secundario: #ff0000; 
     }
 }
+
+
+
+
 
