@@ -1,4 +1,4 @@
-/*Reset, para evitar problemas a futuro, dejamos desde un principio unos estilos definidas "por defecto", luego se van cambiando los objetos concretos. */
+/*RESET, para evitar problemas a futuro, dejamos desde un principio unos estilos definidas "por defecto", luego se van cambiando los objetos concretos. */
 *, *::before, *::after {
     box-sizing: border-box;
 }
@@ -52,7 +52,7 @@ img, video {
 :root {
     --color-texto: #302630;
     --color-fondo: #FFF7F9;
-    --color-superficie: #ffffff; /*Fondo2*/
+    --color-superficie: #aaddff; /*Fondo2*/
     --color-enlace: #ff25b6;
     --color-borde: #000000;
     --color-secundario: #ff0000;
@@ -70,7 +70,10 @@ img, video {
     }
 }
 
-
+header {
+    padding: var(--espacio);
+    background-color: var(--color-superficie);
+}
 
 
 
