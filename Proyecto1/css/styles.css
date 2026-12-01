@@ -23,10 +23,6 @@ body {
     margin: 0;
 }
 
-body {
-    font-family: var(--fuente-texto);
-}
-
 h1, h2, h3, h4, h5, h6 {
     font-family: var(--fuente-titulos);
 }
@@ -45,6 +41,7 @@ img, video {
     --fuente-texto: "Exo 2", sans-serif;
     --espacio: 1rem;
     --radio: 0.5rem;
+    --ROSA: rgb(255, 55, 205);
 }
 
 
@@ -52,6 +49,7 @@ img, video {
 :root {
     --color-texto: #302630;
     --color-fondo: #FFF7F9;
+    --color-cab-fot: #cc4a4a;
     --color-superficie: #aaddff; /*Fondo2*/
     --color-enlace: #ff25b6;
     --color-borde: #000000;
@@ -63,6 +61,7 @@ img, video {
     :root {
         --color-texto: #F5EAF0;
         --color-fondo: #1a1a1a;
+        --color-cab-fot: #302630;
         --color-superficie: #ff25b6; /*Fondo2*/
         --color-enlace: #F08BAD;     
         --color-borde: #F5EAF0;
@@ -70,10 +69,94 @@ img, video {
     }
 }
 
-header {
-    padding: var(--espacio);
-    background-color: var(--color-superficie);
+/*Atajo por teclado*/
+a:focus {
+    outline: 0.5ram var(--color-enlace);
+    outline-offset: 1ram;
 }
 
 
+/*CABECERA*/
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: var(--espacio);
+    background-color: var(--color-cab-fot);
+    border: 2px solid var(--color-borde);
+}
 
+header > a {
+    display: flex;
+    align-items: center;
+}
+
+
+/*Textos de la cabecera de arriba*/
+.identidad-texto {
+    display: flex;
+    flex-direction: column;
+    margin-left: 1rem;
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+    background-color: var(--color-superficie);
+    padding: 0.5rem;
+    cursor: default;
+}
+
+.menu {
+    width: 100%;
+    margin-top: var(--espacio);
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: var(--espacio);
+}
+
+.menu li{
+    flex: 1;
+}
+
+.menu a {
+    display: block;
+    text-align: center;
+    padding: var(--espacio);
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio);
+    text-decoration: none;
+}
+/*Hover en el Header*/
+.menu a:hover {
+    background-color: var(--ROSA);
+    color: white;
+    transform: scale(1.075);
+    transition: transform 0.25s ease;
+}
+
+
+/*Footer*/
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: var(--espacio);
+    background-color: var(--color-cab-fot);
+    padding: 0.5rem;
+    margin-top: 1rem;
+} 
+
+footer address, footer p:first-of-type {
+    margin: 0;
+}
+
+footer p:last-of-type {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+}
