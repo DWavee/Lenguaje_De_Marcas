@@ -1,0 +1,47 @@
+/*Reset, para evitar problemas a futuro, dejamos desde un principio unos estilos definidas "por defecto", luego se van cambiando los objetos concretos. */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    line-height: 1.5;
+    margin: 0;
+}
+
+img, video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/*Variables*/
+:root {
+    --espacio: 1rem;
+    --radio: 0.5rem;
+}
+
+
+/*Modo claro*/
+:root {
+    --color-texto: #e42b2b;
+    --color-fondo: #01e73b;
+    --color-superficie: #f1e203; /*Fondo2*/
+    --color-enlace: #0803ff;
+}
+
+/*Modo oscuro*/
+:root {
+    color-scheme: light dark;
+    @media (prefers-color-scheme: dark) {
+        :root {
+            --color-texto: #x;
+            --color-fondo: #x;
+            --color-superficie: #x; /*Fondo2*/
+            --color-enlace: #x;        
+        }
+    }
+}
+
