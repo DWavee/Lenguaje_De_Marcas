@@ -41,7 +41,6 @@ img, video {
     --fuente-texto: "Exo 2", sans-serif;
     --espacio: 1rem;
     --radio: 0.5rem;
-    --ROSA: rgb(255, 55, 205);
 }
 
 
@@ -50,10 +49,10 @@ img, video {
     --color-texto: #302630;
     --color-fondo: #FFF7F9;
     --color-cab-fot: #cc4a4a;
-    --color-superficie: #aaddff; /*Fondo2*/
-    --color-enlace: #ff25b6;
-    --color-borde: #000000;
-    --color-secundario: #ff0000;
+    --color-superficie: #FF25B6; /*Fondo2*/
+    --color-enlace: #302630;
+    --color-borde: #302630;
+    --color-secundario: #FF0000;
 }
 
 /*Modo oscuro*/
@@ -99,7 +98,7 @@ header > a {
     margin-left: 1rem;
     border: 1px solid var(--color-borde);
     border-radius: var(--radio);
-    background-color: var(--color-superficie);
+    background-color: rgba(255, 255, 255, 0.75);
     padding: 0.5rem;
     cursor: default;
 }
@@ -125,17 +124,20 @@ header > a {
     display: block;
     text-align: center;
     padding: var(--espacio);
-    background-color: var(--color-superficie);
+    background-color: rgba(255, 255, 255, 0.75);
     border: 1px solid var(--color-borde);
     border-radius: var(--radio);
     text-decoration: none;
+    color: rgba(0, 0, 0, 0.75)
+
 }
 /*Hover en el Header*/
 .menu a:hover {
-    background-color: var(--ROSA);
+    background-color: rgba(255, 0, 170, 0.75);
     color: white;
-    transform: scale(1.075);
+    transform: scale(1.05);
     transition: transform 0.25s ease;
+    border: 1.3px solid black;
 }
 
 
