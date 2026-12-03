@@ -113,7 +113,7 @@ header > a {
     margin-left: 1rem;
     border: 1px solid black;
     border-radius: var(--radio);
-    background-color: rgba(255, 255, 255, 0.75);
+    background-color: rgba(255, 255, 255, 0.875);
     padding: 0.5rem;
     cursor: default;
     text-decoration: solid;
