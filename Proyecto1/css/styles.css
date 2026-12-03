@@ -79,7 +79,7 @@ header {
     max-width: 1725px;
     margin: 0 auto; /*Sin esto la cabecera se queda pegada en un lado, reparte todo automáticamente, pero con el align center de arriba se centra*/
 
-    background-image: url(/assets/img/fondo_cabecera.jpg);
+    background-image: url(../assets/img/fondo_cabecera.jpg);
     background-size: auto 175px;
     background-position: center;
     background-repeat: no-repeat;
