@@ -1,0 +1,182 @@
+/*RESET, para evitar problemas a futuro, dejamos desde un principio unos estilos definidas "por defecto", luego se van cambiando los objetos concretos. */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/*Variables*/
+:root {
+    --fuente-titulos: "Poor Richard", serif;
+    --fuente-texto: "Exo 2", sans-serif;
+    --espacio: 1rem;
+    --radio: 0.5rem;
+}
+
+
+/*Modo claro*/
+:root {
+    --color-texto: #302630;
+    --color-fondo: #eaf6fa;
+    --rosa: #FF25B6;
+    --rojo: #FF0000;
+}
+
+/*Modo oscuro*/
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-fondo: #1e1e24;
+    }
+}
+
+
+/*TIPOGRAFÍAS*/
+@font-face {
+    font-family: "Poor Richard";
+    src: url("../assets/media/fonts/poor-richard.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Exo 2";
+    src: url("../assets/media/fonts/Exo2-Regular.ttf") format("truetype");
+}
+/*----------*/
+
+body {
+    font-family: var(--fuente-texto);
+    color: black;
+    background-color: var(--color-fondo);
+    line-height: 1.5;
+    margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--fuente-titulos);
+}
+
+
+img, video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/*Atajo por teclado*/
+a:focus {
+    outline: 0.5ram var(--color-enlace);
+    outline-offset: 1ram;
+}
+
+
+/*CABECERA*/
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: var(--espacio);
+
+    /*Con width se consigue hacer que se intente ocupar el máximo de la cabecera, pero luego definimos el tamaño en px de la foto de fondo.*/
+    width: 100%;        
+    max-width: 1725px;
+    margin: 0 auto; /*Sin esto la cabecera se queda pegada en un lado, reparte todo automáticamente, pero con el align center de arriba se centra*/
+
+    background-image: url(../assets/img/fondo_cabecera.jpg);
+    background-size: auto 175px;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 3px solid black;
+    border-radius: 10px;
+}
+
+header > a {
+    display: flex;
+    align-items: center;
+}
+
+
+/*Textos de la cabecera de arriba*/
+.identidad-texto {
+    display: flex;
+    flex-direction: column;
+    margin-left: 1rem;
+    border: 1px solid black;
+    border-radius: var(--radio);
+    background-color: rgba(255, 255, 255, 0.75);
+    padding: 0.5rem;
+    cursor: default;
+
+}
+
+.boton-modo-oscuro{
+    background-color: var(--acent-pink);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0,3 ease, box shaddow 0.3 ease;
+    margin: 5px;
+}
+
+.menu {
+    width: 100%;
+    margin-top: var(--espacio);
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: var(--espacio);
+}
+
+.menu li{
+    flex: 1;
+}
+
+.menu a {
+    display: block;
+    text-align: center;
+    padding: var(--espacio);
+    background-color: #ea92cd;
+    border: 1px solid black;
+    border-radius: var(--radio);
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.75)
+
+}
+/*Hover en el Header*/
+.menu a:hover {
+    background-color: rgba(255, 0, 170, 0.75);
+    color: white;
+    transform: scale(1.05);
+    transition: transform 0.25s ease;
+    border: 1.3px solid black;
+}
+
+
+/*Footer*/
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: var(--espacio);
+    background-color: var(--rosa);
+    padding: 0.5rem;
+    margin-top: 1rem;
+    border-radius: 25px;
+} 
+
+footer address, footer p:first-of-type {
+    margin: 0;
+}
+
+footer p:last-of-type {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+}
