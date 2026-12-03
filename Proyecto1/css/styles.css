@@ -3,6 +3,31 @@
     box-sizing: border-box;
 }
 
+/*Variables*/
+:root {
+    --fuente-titulos: "Poor Richard", serif;
+    --fuente-texto: "Exo 2", sans-serif;
+    --espacio: 1rem;
+    --radio: 0.5rem;
+}
+
+
+/*Modo claro*/
+:root {
+    --color-texto: #302630;
+    --color-fondo: #eaf6fa;
+    --rosa: #FF25B6;
+    --rojo: #FF0000;
+}
+
+/*Modo oscuro*/
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-fondo: #1e1e24;
+    }
+}
+
+
 /*TIPOGRAFÍAS*/
 @font-face {
     font-family: "Poor Richard";
@@ -17,7 +42,7 @@
 
 body {
     font-family: var(--fuente-texto);
-    color: var(--color-texto);
+    color: black;
     background-color: var(--color-fondo);
     line-height: 1.5;
     margin: 0;
@@ -35,39 +60,6 @@ img, video {
 }
 
 
-/*Variables*/
-:root {
-    --fuente-titulos: "Poor Richard", serif;
-    --fuente-texto: "Exo 2", sans-serif;
-    --espacio: 1rem;
-    --radio: 0.5rem;
-}
-
-
-/*Modo claro*/
-:root {
-    --color-texto: #302630;
-    --color-fondo: #FFF7F9;
-    --color-cab-fot: #cc4a4a;
-    --color-superficie: #FF25B6; /*Fondo2*/
-    --color-enlace: #302630;
-    --color-borde: #302630;
-    --color-secundario: #FF0000;
-}
-
-/*Modo oscuro*/
-@media (prefers-color-scheme: dark) {
-    :root {
-        --color-texto: #F5EAF0;
-        --color-fondo: #1a1a1a;
-        --color-cab-fot: #302630;
-        --color-superficie: #ff25b6; /*Fondo2*/
-        --color-enlace: #F08BAD;     
-        --color-borde: #F5EAF0;
-        --color-secundario: #ff0000; 
-    }
-}
-
 /*Atajo por teclado*/
 a:focus {
     outline: 0.5ram var(--color-enlace);
@@ -81,8 +73,18 @@ header {
     flex-wrap: wrap;
     align-items: center;
     padding: var(--espacio);
-    background-color: var(--color-cab-fot);
-    border: 2px solid var(--color-borde);
+
+    /*Con width se consigue hacer que se intente ocupar el máximo de la cabecera, pero luego definimos el tamaño en px de la foto de fondo.*/
+    width: 100%;        
+    max-width: 1725px;
+    margin: 0 auto; /*Sin esto la cabecera se queda pegada en un lado, reparte todo automáticamente, pero con el align center de arriba se centra*/
+
+    background-image: url(/assets/img/fondo_cabecera.jpg);
+    background-size: auto 175px;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 2px solid black;
 }
 
 header > a {
@@ -124,8 +126,8 @@ header > a {
     display: block;
     text-align: center;
     padding: var(--espacio);
-    background-color: rgba(255, 255, 255, 0.75);
-    border: 1px solid var(--color-borde);
+    background-color: #ea92cd;
+    border: 1px solid black;
     border-radius: var(--radio);
     text-decoration: none;
     color: rgba(0, 0, 0, 0.75)
