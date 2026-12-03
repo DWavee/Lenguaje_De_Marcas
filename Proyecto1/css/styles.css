@@ -59,6 +59,10 @@ img, video {
     height: auto;
 }
 
+a{
+    color: var(--rosa);
+    text-decoration: solid;
+}
 
 /*Atajo por teclado*/
 a:focus {
@@ -104,21 +108,13 @@ header > a {
     background-color: rgba(255, 255, 255, 0.75);
     padding: 0.5rem;
     cursor: default;
-
+    text-decoration: solid;
 }
 
-.boton-modo-oscuro{
-    background-color: var(--acent-pink);
-    color: #ffffff;
-    border: none;
-    border-radius: 8px;
-    padding: 10px 18px;
-    font-weight: bold;
-    font-size: 0.95rem;
-    cursor: pointer;
-    transition: transform 0.2s ease, background-color 0,3 ease, box shaddow 0.3 ease;
-    margin: 5px;
+.identidad-texto .rosa {
+    color: var(--rosa);
 }
+
 
 .menu {
     width: 100%;
@@ -165,18 +161,25 @@ footer {
     justify-content: center;
     align-items: center;
     gap: var(--espacio);
-    background-color: var(--rosa);
     padding: 0.5rem;
     margin-top: 1rem;
     border-radius: 25px;
+    border: 2px solid black;
+
+    background-image: url(../assets/img/fondo_pie.jpg);
+    background-color: white;
+    background-size: auto 175px;
+    background-position: right;
+    background-repeat: no-repeat;
 } 
+
 
 footer address, footer p:first-of-type {
     margin: 0;
 }
 
 footer p:last-of-type {
-    width: 100%;
     text-align: center;
     margin: 0;
 }
+
