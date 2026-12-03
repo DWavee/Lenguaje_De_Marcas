@@ -84,7 +84,8 @@ header {
     background-position: center;
     background-repeat: no-repeat;
 
-    border: 2px solid black;
+    border: 3px solid black;
+    border-radius: 10px;
 }
 
 header > a {
@@ -98,11 +99,25 @@ header > a {
     display: flex;
     flex-direction: column;
     margin-left: 1rem;
-    border: 1px solid var(--color-borde);
+    border: 1px solid black;
     border-radius: var(--radio);
     background-color: rgba(255, 255, 255, 0.75);
     padding: 0.5rem;
     cursor: default;
+
+}
+
+.boton-modo-oscuro{
+    background-color: var(--acent-pink);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0,3 ease, box shaddow 0.3 ease;
+    margin: 5px;
 }
 
 .menu {
@@ -150,9 +165,10 @@ footer {
     justify-content: center;
     align-items: center;
     gap: var(--espacio);
-    background-color: var(--color-cab-fot);
+    background-color: var(--rosa);
     padding: 0.5rem;
     margin-top: 1rem;
+    border-radius: 25px;
 } 
 
 footer address, footer p:first-of-type {
