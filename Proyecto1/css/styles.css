@@ -14,8 +14,9 @@
 
 /*Modo claro*/
 :root {
-    --color-texto: #302630;
-    --color-fondo: #eaf6fa;
+    --color-texto: #3e2a3e;
+    --color-fondo: #edfcff;
+    --color-texto-pie: black;
     --rosa: #FF25B6;
     --rojo: #FF0000;
 }
@@ -23,6 +24,7 @@
 /*Modo oscuro*/
 @media (prefers-color-scheme: dark) {
     :root {
+        --color-texto: white;
         --color-fondo: #1e1e24;
     }
 }
@@ -42,7 +44,7 @@
 
 body {
     font-family: var(--fuente-texto);
-    color: black;
+    color: var(--color-texto);
     background-color: var(--color-fondo);
     line-height: 1.5;
     margin: 0;
@@ -51,7 +53,13 @@ body {
 h1, h2, h3, h4, h5, h6 {
     font-family: var(--fuente-titulos);
 }
+h1 {
+    color: var(--rosa)
+}
 
+h2 {
+    color: black
+}
 
 img, video {
     display: block;
@@ -113,6 +121,7 @@ header > a {
 
 .identidad-texto .rosa {
     color: var(--rosa);
+    font-size: 17px;
 }
 
 
@@ -165,6 +174,7 @@ footer {
     margin-top: 1rem;
     border-radius: 25px;
     border: 2px solid black;
+    color: var(--color-texto-pie);
 
     background-image: url(../assets/img/fondo_pie.jpg);
     background-color: white;
