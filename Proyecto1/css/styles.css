@@ -183,6 +183,7 @@ header > a {
 
 
 /*Colores para la navegación del Header*/
+/*Al degradar los menus del nav, este pisaba la propiedad de las clases de a continuación, cambiando de background-color a background ya se superpone al degradado*/
 .menu .color1 a:hover {
     background: rgba(255, 0, 0, 0.795);
 }
