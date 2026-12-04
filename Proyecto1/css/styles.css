@@ -213,7 +213,6 @@ header > a {
 /*-------------------------------------------*/
 /*Footer*/
 footer {
-    
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -234,7 +233,6 @@ footer {
     /*Capa, para que este sobre el botón flechita*/
     position: relative;
     z-index: 20;
-
 } 
 
 
