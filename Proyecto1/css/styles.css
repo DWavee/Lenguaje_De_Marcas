@@ -15,17 +15,23 @@
 /*Modo claro*/
 :root {
     --color-texto: #3e2a3e;
-    --color-fondo: #edfcff;
+    --color-fondo: #ffeafb;
     --color-texto-pie: black;
+    --texto-modo-oscuro: rgb(0, 0, 0);
+    --texto-modo-oscuro2: white;
+    --texto-negro: black;
     --rosa: #FF25B6;
     --rojo: #FF0000;
 }
 
 /*Modo oscuro*/
-@media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme: light) {
     :root {
         --color-texto: white;
-        --color-fondo: #1e1e24;
+        --color-fondo: #473741;
+        --texto-modo-oscuro: white;
+        --texto-modo-oscuro2:black;
+
     }
 }
 
@@ -58,7 +64,7 @@ h1 {
 }
 
 h2 {
-    color: black
+    color: var(--texto-modo-oscuro)
 }
 
 img, video {
@@ -87,17 +93,23 @@ header {
     padding: var(--espacio);
 
     /*Con width se consigue hacer que se intente ocupar el máximo de la cabecera, pero luego definimos el tamaño en px de la foto de fondo.*/
-    width: 100%;        
+    width: 90%;        
     max-width: 1725px;
     margin: 0 auto; /*Sin esto la cabecera se queda pegada en un lado, reparte todo automáticamente, pero con el align center de arriba se centra*/
 
-    background-image: url(../assets/img/fondo_cabecera.jpg);
-    background-size: auto 175px;
+    background-image: url(../assets/img/fondo_cabecera2.jpeg);
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
     border: 3px solid black;
     border-radius: 10px;
+}
+
+header > a img {
+    width: 100px;
+    height: 100px;
+    transform: rotate(-10deg);
 }
 
 header > a {
@@ -117,6 +129,7 @@ header > a {
     padding: 0.5rem;
     cursor: default;
     text-decoration: solid;
+    color: var(--texto-negro);
 }
 
 .identidad-texto .rosa {
@@ -146,23 +159,38 @@ header > a {
     display: block;
     text-align: center;
     padding: var(--espacio);
-    background-color: #ea92cd;
-    border: 1px solid black;
+    background-color: #fc96da;
+    border: 1.5px solid black;
     border-radius: var(--radio);
     text-decoration: none;
     color: rgba(0, 0, 0, 0.75)
-
 }
 /*Hover en el Header*/
 .menu a:hover {
-    background-color: rgba(255, 0, 170, 0.75);
     color: white;
     transform: scale(1.05);
     transition: transform 0.25s ease;
     border: 1.3px solid black;
 }
 
+.menu .color1 a:hover {
+    background-color: rgba(255, 0, 0, 0.795);
+}
+.menu .color2 a:hover {
+    background-color: rgba(0, 255, 21, 0.897);
+}
 
+.menu .color3 a:hover {
+    background-color: rgba(255, 251, 4, 0.911);
+}
+
+.menu .color4 a:hover {
+    background-color: rgba(47, 0, 255, 0.795);
+}
+
+.menu .color5 a:hover {
+    background-color: rgba(255, 102, 0, 0.836);
+}
 /*Footer*/
 footer {
     display: flex;
@@ -171,7 +199,6 @@ footer {
     align-items: center;
     gap: var(--espacio);
     padding: 0.5rem;
-    margin-top: 1rem;
     border-radius: 25px;
     border: 2px solid black;
     color: var(--color-texto-pie);
@@ -181,6 +208,7 @@ footer {
     background-size: auto 175px;
     background-position: right;
     background-repeat: no-repeat;
+    margin: var(--espacio);
 } 
 
 
@@ -191,5 +219,6 @@ footer address, footer p:first-of-type {
 footer p:last-of-type {
     text-align: center;
     margin: 0;
+    flex-basis: 100% /*Obliga al texto de abajo a estar en una segunda linea, en ciertos formatos se juntaba todo en 1*/
 }
 
