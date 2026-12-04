@@ -1,4 +1,4 @@
-/*RESET, para evitar problemas a futuro, dejamos desde un principio unos estilos definidas "por defecto", luego se van cambiando los objetos concretos. */
+/*RESET, para evitar problemas a futuro*/
 *, *::before, *::after {
     box-sizing: border-box;
 }
@@ -36,7 +36,7 @@
     }
 }
 
-
+/*-------------------------------------------*/
 /*TIPOGRAFÍAS*/
 @font-face {
     font-family: "Poor Richard";
@@ -47,8 +47,8 @@
     font-family: "Exo 2";
     src: url("../assets/media/fonts/Exo2-Regular.ttf") format("truetype");
 }
-/*----------*/
 
+/*-------------------------------------------*/
 body {
     font-family: var(--fuente-texto);
     color: var(--color-texto);
@@ -79,13 +79,14 @@ a{
     text-decoration: solid;
 }
 
+/*-------------------------------------------*/
 /*Atajo por teclado*/
 a:focus {
     outline: 0.5ram var(--color-enlace);
     outline-offset: 1ram;
 }
 
-
+/*-------------------------------------------*/
 /*CABECERA*/
 header {
     display: flex;
@@ -93,10 +94,10 @@ header {
     align-items: center;
     padding: var(--espacio);
 
-    /*Con width se consigue hacer que se intente ocupar el máximo de la cabecera, pero luego definimos el tamaño en px de la foto de fondo.*/
-    width: 90%;        
+    width: 90%; /*Con width se consigue hacer que se intente ocupar el máximo de la cabecera, pero luego definimos el tamaño en px de la foto de fondo.*/  
     max-width: 1725px;
-    margin: 0 auto; /*Sin esto la cabecera se queda pegada en un lado, reparte todo automáticamente, pero con el align center de arriba se centra*/
+    margin: 0 auto; /*Sin margin 0 auto la cabecera se queda pegada en un lado, reparte todo automáticamente, pero con el align center de arriba se centra*/
+    margin-top: var(--espacio);
 
     background-image: url(../assets/img/fondo_cabecera2.jpeg);
     background-size: cover;
@@ -133,6 +134,7 @@ header > a {
     color: var(--texto-negro);
 }
 
+
 .identidad-texto .rosa {
     color: var(--rosa);
     font-size: 17px;
@@ -144,6 +146,7 @@ header > a {
     margin-top: var(--espacio);
 }
 
+
 .menu ul {
     display: flex;
     list-style: none;
@@ -152,20 +155,24 @@ header > a {
     gap: var(--espacio);
 }
 
+
 .menu li{
     flex: 1;
 }
+
 
 .menu a {
     display: block;
     text-align: center;
     padding: var(--espacio);
-    background-color: #fc96da;
+    background: linear-gradient(to top left, var(--rosa), #fc96da);
     border: 0.15rem solid black;
     border-radius: var(--radio);
     text-decoration: none;
     color: rgba(0, 0, 0, 0.75)
 }
+
+
 /*Hover en el Header*/
 .menu a:hover {
     color: white;
@@ -174,24 +181,28 @@ header > a {
     border: 0.15rem solid black;
 }
 
+
+/*Colores para la navegación del Header*/
 .menu .color1 a:hover {
-    background-color: rgba(255, 0, 0, 0.795);
+    background: rgba(255, 0, 0, 0.795);
 }
 .menu .color2 a:hover {
-    background-color: rgba(0, 255, 21, 0.897);
+    background: rgba(0, 255, 21, 0.897);
 }
 
 .menu .color3 a:hover {
-    background-color: rgba(255, 251, 4, 0.911);
+    background: rgba(255, 251, 4, 0.911);
 }
 
 .menu .color4 a:hover {
-    background-color: rgba(47, 0, 255, 0.795);
+    background: rgba(47, 0, 255, 0.795);
 }
 
 .menu .color5 a:hover {
-    background-color: rgba(255, 102, 0, 0.836);
+    background: rgba(255, 102, 0, 0.836);
 }
+
+/*-------------------------------------------*/
 /*Footer*/
 footer {
     display: flex;
@@ -217,12 +228,14 @@ footer address, footer p:first-of-type {
     margin: 0;
 }
 
+
 footer p:last-of-type {
     text-align: center;
     margin: 0;
     flex-basis: 100% /*Obliga al texto de abajo a estar en una segunda linea, en ciertos formatos se juntaba todo en 1*/
 }
 
+/*-------------------------------------------*/
 /*IR AL CONTENIDO, BOTÓN ESTÁTICO*/
 .salto-contenido {
 /*Deja el boton quieto en la pantalla*/
@@ -235,4 +248,9 @@ footer p:last-of-type {
     color: white;
     border: 2px solid var(--rosa-fuerte);
     border-radius: 15px;
+}
+
+/*Que se mueva despacito*/
+html {
+    scroll-behavior: smooth;
 }
