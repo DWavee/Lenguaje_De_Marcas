@@ -65,7 +65,7 @@ h1 {
 }
 
 h2 {
-    color: var(--texto-modo-oscuro)
+    color: var(--texto-modo-oscuro-bordes)
 }
 
 img, video {
@@ -82,8 +82,14 @@ a{
 /*-------------------------------------------*/
 /*Atajo por teclado*/
 a:focus {
-    outline: 0.5ram var(--color-enlace);
-    outline-offset: 1ram;
+    outline: 0.5rem var(--rosa);
+    outline-offset: 1rem;
+}
+
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid var(--rosa);
+    outline-offset: 3px;
 }
 
 /*-------------------------------------------*/
@@ -149,6 +155,7 @@ header > a {
 
 .menu ul {
     display: flex;
+    flex-wrap: wrap; /*Si el texto no cabe pasa de línea (móvil)*/
     list-style: none;
     padding: 0;
     margin: 0;
@@ -206,6 +213,7 @@ header > a {
 /*-------------------------------------------*/
 /*Footer*/
 footer {
+    
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -222,6 +230,11 @@ footer {
     background-position: right;
     background-repeat: no-repeat;
     margin: var(--espacio);
+
+    /*Capa, para que este sobre el botón flechita*/
+    position: relative;
+    z-index: 20;
+
 } 
 
 
@@ -233,7 +246,7 @@ footer address, footer p:first-of-type {
 footer p:last-of-type {
     text-align: center;
     margin: 0;
-    flex-basis: 100% /*Obliga al texto de abajo a estar en una segunda linea, en ciertos formatos se juntaba todo en 1*/
+    flex-basis: 100%; /*Obliga al texto de abajo a estar en una segunda linea, en ciertos formatos se juntaba todo en 1*/
 }
 
 /*-------------------------------------------*/
@@ -241,6 +254,8 @@ footer p:last-of-type {
 .salto-contenido {
 /*Deja el boton quieto en la pantalla*/
     position: fixed; 
+    z-index: 10;  /*Capa*/
+
     padding: 0.5rem 1rem;
     bottom: 1rem;
     right: 1rem;
@@ -254,4 +269,42 @@ footer p:last-of-type {
 /*Que se mueva despacito*/
 html {
     scroll-behavior: smooth;
+}
+
+/*-------------------------------------------*/
+ /*Móvil*/
+@media (max-width: 600px){
+    body {
+        padding-left: var(--espacio);
+        padding-right: var(--espacio);
+        text-align: center;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+        background-size: cover;
+        background-color: transparent; 
+    }
+
+    footer address, footer p{
+        background-color: rgba(255, 255, 255, 0.584);
+        border-radius: 12px;
+    }
+
+    iframe, video {
+        display: block;
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/*Tablet*/
+@media (max-width: 900px) {
+
 }
