@@ -23,6 +23,7 @@
     --rosa-fuerte: #42062e;
     --rosa: #FF25B6;
     --rojo: #FF0000;
+    --sombra: #FF25B6;
 }
 
 /*Modo oscuro*/
@@ -32,6 +33,7 @@
         --color-fondo: #473741;
         --texto-modo-oscuro-bordes: white;
         --texto-modo-oscuro2:black;
+        --sombra: white;
 
     }
 }
@@ -55,17 +57,25 @@ body {
     background-color: var(--color-fondo);
     line-height: 1.5;
     margin: 0;
+    text-align: center;
 }
 
 h1, h2, h3, h4, h5, h6 {
     font-family: var(--fuente-titulos);
 }
 h1 {
-    color: var(--rosa)
+    color: var(--rosa);
+    font-size: 4rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0px 0px 15px var(--rosa);
 }
 
 h2 {
-    color: var(--texto-modo-oscuro-bordes)
+    color: var(--texto-modo-oscuro-bordes);
+    font-size: 3rem;
+    margin-bottom: 0.75rem;
+    text-shadow: 0px 0px 15px var(--sombra)
 }
 
 img, video {
@@ -77,6 +87,30 @@ img, video {
 a{
     color: var(--rosa);
     text-decoration: solid;
+}
+
+p {
+    font-size: 1.3rem;
+}
+
+#bienvenida p:nth-of-type(n + 2) { /*Llama a los 2 ultimos elementos, n es como una variable que se sustituye x el elemento, osea p+2, el segundo y el tercero de ese tipo*/
+    display: inline;
+}
+
+#presentacion figcaption, p {
+    font-size: 1.3rem;
+}
+
+iframe, video {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    margin-inline: auto;
+    border: 0.15rem solid var(--texto-modo-oscuro-bordes);
+    box-shadow: 0px 0px 20px var(--rosa);
+    margin-bottom: var(--espacio);
 }
 
 /*-------------------------------------------*/
@@ -186,6 +220,8 @@ header > a {
     transform: scale(1.05);
     transition: transform 0.25s ease;
     border: 0.15rem solid black;
+    box-shadow: 0px 0px 20px white;
+    text-decoration: solid;
 }
 
 
@@ -199,7 +235,7 @@ header > a {
 }
 
 .menu .color3 a:hover {
-    background: rgba(255, 251, 4, 0.911);
+    background: rgba(255, 251, 0, 0.718);
 }
 
 .menu .color4 a:hover {
@@ -255,7 +291,7 @@ footer p:last-of-type {
     z-index: 10;  /*Capa*/
 
     padding: 0.5rem 1rem;
-    bottom: 1rem;
+    bottom: 1.25rem;
     right: 1rem;
 
     background-color: var(--rosa);
@@ -304,5 +340,10 @@ html {
 
 /*Tablet*/
 @media (max-width: 900px) {
-
+    footer address, footer p{
+        background-color: rgba(255, 255, 255, 0.584);
+        border-radius: 12px;
+    }
 }
+
+/*-------------------------------------------*/
