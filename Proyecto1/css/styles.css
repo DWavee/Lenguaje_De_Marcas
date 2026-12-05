@@ -22,6 +22,7 @@
     --texto-modo-oscuro2: white;
     --texto-negro: black;
     --rosa-fuerte: #42062e;
+    --borde-web: #42062e;
     --rosa: #FF25B6;
     --rojo: #FF0000;
     --sombra: #FF25B6;
@@ -36,7 +37,7 @@
         --texto-modo-oscuro-bordes: white;
         --texto-modo-oscuro2:black;
         --sombra: white;
-
+        --borde-web: white;
     }
 }
 
@@ -60,6 +61,9 @@ body {
     line-height: 1.5;
     margin: 0;
     text-align: center;
+    border: 3px solid var(--borde-web);
+    border-radius: 10px;
+    padding: 0.5rem;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -428,6 +432,7 @@ header > a {
     margin-top: 0.5rem;
 }
 
+/*-------------------------------------------*/
 /*Catálogo Monokuma*/
 #catalogo_monokuma ul{
     display: grid;
@@ -529,6 +534,7 @@ header > a {
     padding-right: 1rem;
 }
 
+/*-------------------------------------------*/
 /*Fondo personalizado*/
 #makoto img{
     background-color: #dabba9;
@@ -694,6 +700,62 @@ header > a {
 
 #monokuma:hover {
     box-shadow: 0 0 25px 5px #ff0303 !important;
+}
+
+/*-------------------------------------------*/
+/*Estilos Página de Datos*/
+#origen{
+    text-align: center;
+    align-items: center;
+}
+
+#origen, #transformacion {
+    padding-inline: 1rem;
+    box-sizing: border-box;
+}
+
+#origen dl {
+    display: grid;
+    grid-template-columns: minmax(0, max-content) minmax(0, 1fr);
+    gap: var(--espacio);
+    min-width: 0;
+    justify-content: center;
+    text-align: right;
+}
+
+#origen dd {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+#origen dt {
+    font-weight: bold;
+    text-align: left;
+}
+
+#transformacion * {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+
+#transformacion pre {
+    white-space: pre-wrap;
+}
+
+#transformacion figure{
+    text-align: left;
+}
+#transformacion figcaption {
+    text-align: center;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+#transformacion ul>li>code {
+    font-weight: bold;
+    font-size: 1rem;
 }
 
 /*-------------------------------------------*/
@@ -871,6 +933,11 @@ html {
     header {
         background-position: 60% 25%;
         width: 75%;
+    }
+
+    #origen dl {
+        padding-inline: 1rem;
+        box-sizing: border-box;
     }
 }
 /*-------------------------------------------*/
