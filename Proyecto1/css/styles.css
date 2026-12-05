@@ -336,11 +336,10 @@ header > a {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    padding: 1rem;
     box-sizing: border-box;
     border: 2.5px solid var(--rosa-fuerte);
+    overflow: hidden;
     border-radius: 10px;
-    padding-top: 1rem;
     box-shadow: 0 4px 10px rgba(66, 6, 46, 0.15);
 }
 
@@ -360,8 +359,6 @@ header > a {
 #personajes article:hover h3 {
     color: var(--rosa);
 }
-
-
 
 #personajes article a {
     display: flex;
@@ -417,11 +414,11 @@ header > a {
     border: 2.5px solid var(--rosa-fuerte);
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(66, 6, 46, 0.15);
-}
+    background: linear-gradient(to top, #000000 0%, #808080 35%, #ffffff 100%);}
 
 
 #catalogo_monokuma article:hover {
-    transform: scale(1.1);
+    transform: scale(1.05);
     transition: transform 0.25s ease;
     box-shadow: 0px 0px 20px var(--rosa);
 }
@@ -434,7 +431,7 @@ header > a {
 }
 
 #catalogo_monokuma article:hover h3 {
-    color: var(--rosa);
+    color: var(--rojo);
 }
 
 #catalogo_monokuma article a {
@@ -477,6 +474,170 @@ header > a {
     padding-right: 1rem;
 }
 
+/*Fondo personalizado*/
+#makoto img{
+    background-color: #dabba9;
+}
+
+#makoto:hover {
+    box-shadow: 0 0 25px 5px #dabba9 !important;
+}
+
+
+
+#sayaka img{
+    background-color: #f7c6f0;
+}
+
+#sayaka:hover {
+    box-shadow: 0 0 25px 5px #f3afe9 !important;
+}
+
+
+
+#mondo img{
+    background-color: #eaeaea;
+}
+
+#mondo:hover {
+    box-shadow: 0 0 25px 5px #b3acac !important;
+}
+
+
+
+
+#aoi img{
+    background-color: #d7e0f8;
+}
+
+#aoi:hover {
+    box-shadow: 0 0 25px 5px #afc1f1 !important;
+}
+
+
+
+#sakura img{
+    background-color: #eea4a4;
+}
+
+#sakura:hover {
+    box-shadow: 0 0 25px 5px #f69c9c !important;
+}
+
+
+
+#leon img{
+    background-color: #ffb390;
+}
+
+#leon:hover {
+    box-shadow: 0 0 25px 5px #ed9e7a !important;
+}
+
+
+
+#toko img{
+    background-color: #e5cef9;
+}
+
+#toko:hover {
+    box-shadow: 0 0 25px 5px #dbb8fa !important;
+}
+
+
+
+#byakuya img{
+    background-color: #fbe2d1;
+}
+
+#byakuya:hover {
+    box-shadow: 0 0 25px 5px #f1c9ae !important;
+}
+
+
+
+#yasuhiro img{
+    background-color: #E8D0B9;
+}
+
+#yasuhiro:hover {
+    box-shadow: 0 0 25px 5px #f3cfae !important;
+}
+
+
+
+#celestia img{
+    background-color: #ffb1ad;
+}
+
+#celestia:hover {
+    box-shadow: 0 0 25px 5px #ed8984 !important;
+}
+
+
+
+#hifumi img{
+    background-color: #b7d1f6;
+}
+
+#hifumi:hover {
+    box-shadow: 0 0 25px 5px #93b8ec !important;
+}
+
+
+
+#kiyotaka img{
+    background-color: #eaeaea;
+}
+
+#kiyotaka:hover {
+    box-shadow: 0 0 25px 5px #b3acac !important;
+}
+
+
+
+
+#junko img{
+    background-color: #ffd3df;
+}
+
+#junko:hover {
+    box-shadow: 0 0 25px 5px #f9aec2 !important;
+}
+
+
+
+#kyoko img{
+    background-color: #f0caf0;
+}
+
+#kyoko:hover {
+    box-shadow: 0 0 25px 5px #e8b7f6 !important;
+}
+
+
+
+#chihiro img{
+    background-color: #c6f1b5;
+}
+
+#chihiro:hover {
+    box-shadow: 0 0 25px 5px #bbf7a3 !important;
+}
+
+
+
+#mukuro img{
+    background-color: #d3d3d3;
+}
+
+#mukuro:hover {
+    box-shadow: 0 0 25px 5px #afaeae !important;
+}
+
+#monokuma:hover {
+    box-shadow: 0 0 25px 5px #ff0303 !important;
+}
 
 /*-------------------------------------------*/
 /*Footer*/
