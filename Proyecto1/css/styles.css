@@ -87,6 +87,10 @@ img, video {
     height: auto;
 }
 
+iframe {
+    border-radius: 12px;
+}
+
 a{
     color: var(--rosa);
     text-decoration: solid;
@@ -166,6 +170,21 @@ header > a img {
     transform: rotate(-10deg);
 }
 
+header > a img:hover { /*ACABO DE DESCUBRIR UN MUNDO NUEVO QUE MARAVILLA ES*/
+    animation:girar 0.2s linear infinite;
+}
+
+@keyframes girar {
+    from {
+        transform: rotate(-10deg);
+    }
+    to {
+        transform: rotate(350deg);
+    }
+}
+
+
+
 header > a {
     display: flex;
     align-items: center;
@@ -183,6 +202,7 @@ header > a {
     padding: 0.5rem;
     cursor: default;
     text-decoration: solid;
+    text-align: left;
     color: var(--texto-negro);
 }
 
@@ -202,6 +222,7 @@ header > a {
 .menu ul {
     display: flex;
     flex-wrap: wrap; /*Si el texto no cabe pasa de línea (móvil)*/
+    align-items: center;
     list-style: none;
     padding: 0;
     margin: 0;
@@ -845,4 +866,11 @@ html {
     }
 }
 
+/*Ordenador*/
+@media (min-width: 901px) {
+    header {
+        background-position: 60% 25%;
+        width: 75%;
+    }
+}
 /*-------------------------------------------*/
