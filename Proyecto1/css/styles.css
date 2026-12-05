@@ -843,6 +843,54 @@ button:hover, input[type="submit"]:hover {
 }
 
 /*-------------------------------------------*/
+/*Estilos Comparativa*/
+table {
+    border-collapse: collapse; 
+    background-color: rgba(255, 255, 255, 0.901);
+    border-radius: 12px;
+    overflow: hidden; 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4); 
+    font-size: 1.1rem;
+    width: 90%;
+    margin: 1rem auto;}
+
+th { 
+    background-color: var(--accent-pink);
+    color: black;
+    padding: 16px 25px; /*Aumento de tamaño arriba abajo*/
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
+td { 
+    padding: 14px 20px;
+    text-align: center;
+    color: black
+}
+
+tr.fallecido:hover {
+    background-color: rgb(255, 197, 197);
+}
+
+tr.superviviente:hover {
+    background-color: rgb(220, 254, 209);
+}
+
+tfoot {
+    background-color: var(--rosa);
+    text-shadow: 0 0 20px white;
+}
+tfoot th, tfoot td {
+    font-weight: bold;
+}
+
+caption {
+    font-weight: bold;
+    text-shadow: 0 0 5px white;
+    color: black
+}
+
+/*-------------------------------------------*/
 /*Footer*/
 footer {
     display: flex;
@@ -996,8 +1044,84 @@ html {
     }
 
     #catalogo_monokuma article{
-    background: linear-gradient(to bottom, #000000 0%, #808080 35%, #ffffff 100%);}
+        background: linear-gradient(to bottom, #000000 0%, #808080 35%, #ffffff 100%);
+    }
 
+
+    table { /*La tabla al no caber de lado, va a ir para abajo*/
+        display: block;
+        font-size: 0.75rem;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tbody {
+        display: block;
+    }
+
+    tbody tr { 
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 1rem;
+        padding: 0.8rem;
+        border-radius: 12px;
+    }
+
+    tbody th, tbody td {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px;
+        text-align: right;
+    }
+
+    tbody td:before {
+        content: attr(data-label);
+        font-weight: bold;
+        text-align: left;
+    }
+
+
+    tfoot {
+        display: block;
+        width: 100%;
+    }
+
+    tbody tr:last-child {
+        margin-bottom: 1rem;
+    }
+
+    tfoot tr {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        align-items: center;
+    }
+
+    tfoot th {
+        flex: 1;
+        min-width: 0;
+    }
+
+    tfoot td {
+        flex: 0 0 auto;
+    }
+
+    caption {
+        display: block;
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+
+    th {
+        padding: 8px 5px;
+        font-size: 0.8rem;
+    }
+
+    td {
+        padding: 6px 5px;
+    }
 }
 
 /*Tablet*/
@@ -1011,6 +1135,81 @@ html {
         display: flex;
         justify-content: center;
         align-items: center;
+    }
+
+    table { /*La tabla al no caber de lado, va a ir para abajo*/
+        display: block;
+        font-size: 1.25rem;
+    }
+
+    thead {
+        display: none;
+    }
+
+    tbody {
+        display: block;
+    }
+
+    tbody tr { 
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 1rem;
+        padding: 0.8rem;
+        border-radius: 12px;
+    }
+
+    tbody th, tbody td {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px;
+        text-align: right;
+    }
+
+    tbody td:before {
+        content: attr(data-label);
+        font-weight: bold;
+        text-align: left;
+    }
+
+
+    tfoot {
+        display: block;
+        width: 100%;
+    }
+
+    tbody tr:last-child {
+        margin-bottom: 1rem;
+    }
+
+    tfoot tr {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        align-items: center;
+    }
+
+    tfoot th {
+        flex: 1;
+        min-width: 0;
+    }
+
+    tfoot td {
+        flex: 0 0 auto;
+    }
+
+    caption {
+        display: block;
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+
+    th {
+        padding: 8px 5px;
+        font-size: 1.4rem;
+    }
+
+    td {
+        padding: 6px 5px;
     }
 }
 
