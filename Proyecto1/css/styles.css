@@ -125,10 +125,6 @@ iframe, video {
     color: var(--rosa)
 }
 
-
-
-
-
 /*-------------------------------------------*/
 /*Atajo por teclado*/
 a:focus {
@@ -237,7 +233,7 @@ header > a {
     transition: transform 0.25s ease;
     border: 0.15rem solid black;
     box-shadow: 0px 0px 20px white;
-    text-decoration: solid;
+    font-weight: bold;
 }
 
 
@@ -322,6 +318,58 @@ header > a {
     box-shadow: 0px 0px 20px var(--rosa);
     color: var(--texto-negro)
 }
+
+/*-------------------------------------------*/
+/*Contenido*/
+#personajes ul{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    justify-items: center;
+    align-items: center;
+    gap: 2rem;
+    margin-inline: auto;
+    padding: 2.5rem;
+}
+
+#personajes article {
+    display: flex;
+    flex-direction: column;
+    max-width: 260px;
+    align-items: center;
+    text-align: center;
+    padding: 2.5rem;
+    box-sizing: border-box;
+}
+
+#personajes article a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#personajes article img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-inline: auto;
+}
+
+#personajes dl, dt, dd {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#personajes dl {
+    margin-top: 0.75rem;
+}
+
+#personajes dt {
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+
 
 /*-------------------------------------------*/
 /*Footer*/
