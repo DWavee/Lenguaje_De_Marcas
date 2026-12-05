@@ -769,12 +769,78 @@ header > a {
 }
 
 /*-------------------------------------------*/
-/*Estilos Formulario*/
+/*Estilos Formulario  ARCOIRIS POR TOS LAOOOS*/
+legend {
+    color: var(--rosa);
+    font-size: 40px;
+    font-weight: bold;
+    font-family: var(--fuente-titulos);
+}
+
+/*GRADIENT ARCOIRIS*/
+input[type="text"], input[type="number"] {
+    font-weight: bold;
+    color: black;
+    background: linear-gradient(to left, rgb(113, 212, 255), rgb(169, 255, 77),rgb(255, 192, 97),rgb(255, 97, 97));
+    border: 2.5px solid black;
+    border-radius: 5px;
+}
+
+/*GRADIENT SUNSET*/
+input[type="email"], textPath, textarea {
+    font-weight: bold;
+    color: black;
+    background: linear-gradient(to left, rgb(255, 155, 41), rgb(237, 86, 197), rgb(157, 87, 255) );    
+    border: 2.5px solid black;
+    border-radius: 5px;
+}
+
+/*GRADIENT ACORIS PASTEL*/
+ input[type="url"], select{
+    font-weight: bold;
+    color: black;
+    background: linear-gradient(to left, rgb(113, 212, 255), rgb(169, 255, 77), rgb(255, 192, 97), rgb(255, 116, 232));    
+    border: 2.5px solid black;
+    border-radius: 5px;
+}
 
 
+input[type="radio"]:checked, input[type="checkbox"]:checked {
+    accent-color: var(--rosa);
+}
+
+input[type="url"]::placeholder {
+    color: black;
+    opacity: 0.6;
+}
+
+fieldset {
+    border: 5px solid;
+    border-image: linear-gradient(to left, rgb(255, 155, 41), rgb(237, 86, 197), rgb(157, 87, 255))1;   
+    border-radius: 5px;
+}
 
 
+button, input[type="submit"] {
+    background: linear-gradient(to top left, var(--rosa), #fc96da);
+    color: white;
+    border: 2px solid var(--texto-modo-oscuro-bordes);
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 5px;
+    margin-top: 1rem;
+    transition: transform 0.3s ease;
+}
 
+button:hover, input[type="submit"]:hover {
+    background: linear-gradient(to left, rgb(252, 70, 70), rgb(255, 255, 99), rgb(116, 255, 116), rgb(77, 77, 255));
+    transform: scale(1.1); 
+    box-shadow: 0px 0px 25px var(--rosa);
+    color: black
+}
 
 /*-------------------------------------------*/
 /*Footer*/
