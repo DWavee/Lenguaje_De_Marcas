@@ -68,3 +68,5 @@ En HTML 4.01 o XHTML 1.0 no existía un elemento específico para fechas ni una 
 
 Para el canal he elegido RSS 2.0 porque su estructura es sencilla, directa y ampliamente compatible con cualquier lector de feeds, lo que encaja bien con un catálogo de personajes sin añadir complejidad innecesaria. Lo he ubicado como `feed.xml` en la raíz del repositorio, lo he enlazado desde el `<head>` de `index.html` para que los lectores lo detecten automáticamente, lo he validado con el servicio de feeds del W3C y me he suscrito a él desde un lector de feeds. 
 Suscribirse a este canal tiene sentido para seguidores de *Danganronpa: Trigger Happy Havoc* o visitantes interesados en la wiki que quieran recibir avisos cuando se añadan nuevos personajes o se actualicen fichas sin tener que revisar manualmente las páginas una por una.
+
+![Suscripción al canal RSS en el lector de feeds](assets/img/canal.jpg)
