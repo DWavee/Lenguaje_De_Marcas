@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Danganronpa 1 FanWiki — Catálogo</title>
+    <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/</link>
+    <description>Catálogo de los 17 personajes de Danganronpa: Trigger Happy Havoc.</description>
+    <language>es</language>
+    <atom:link href="https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/feed.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>Aoi Asahina</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/aoi-asahina.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/aoi-asahina.html</guid>
+      <description>Nadadora Definitiva. Estudiante enérgica, deportista y muy leal a sus amigos en la Academia Pico de la Esperanza.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Byakuya Togami</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/byakuya-togami.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/byakuya-togami.html</guid>
+      <description>Heredero Definitivo. Sucesor de la familia Togami, calculador, arrogante y acostumbrado a competir por encima de todos.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Celestia Ludenberg</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/celestia-ludenberg.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/celestia-ludenberg.html</guid>
+      <description>Apostadora Definitiva. Conocida como la Reina de los Mentiroso, destaca por su estética gótica y su sangre fría.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Chihiro Fujisaki</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/chihiro-fujisaki.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/chihiro-fujisaki.html</guid>
+      <description>Programador Definitivo. Experto en informática de carácter tímido y amable que busca superar sus inseguridades.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Hifumi Yamada</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/hifumi-yamada.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/hifumi-yamada.html</guid>
+      <description>Creador de Doujin Definitivo. Apasionado del anime y el manga, famoso por sus obras autopublicadas.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Junko Enoshima</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/junko-enoshima.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/junko-enoshima.html</guid>
+      <description>Modelo Definitiva. Carismática modelo de revista con una personalidad tan llamativa como impredecible.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Kiyotaka Ishimaru</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/kiyotaka-ishimaru.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/kiyotaka-ishimaru.html</guid>
+      <description>Monitor Moral Definitivo. Estudiante estricto, entusiasta del orden y defensor incansable del esfuerzo y las normas.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Kyoko Kirigiri</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/kyoko-kirigiri.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/kyoko-kirigiri.html</guid>
+      <description>Detective Definitiva. Joven reservada, analítica y clave en la investigación de los misterios de la academia.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Leon Kuwata</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/leon-kuwata.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/leon-kuwata.html</guid>
+      <description>Estrella del Béisbol Definitiva. Jugador con un talento natural que sueña con dejar el deporte para dedicarse a la música.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Makoto Naegi</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/makoto-naegi.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/makoto-naegi.html</guid>
+      <description>Afortunado Definitivo. Protagonista optimista que confía en la esperanza y en la cooperación entre compañeros.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Mondo Owada</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/mondo-owada.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/mondo-owada.html</guid>
+      <description>Líder de Banda Motorista Definitivo. Impulsivo y de carácter fuerte, pero con un estricto sentido del honor.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Monokuma</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/monokuma.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/monokuma.html</guid>
+      <description>Director de la Academia Pico de la Esperanza y mente tras el juego de asesinato mutuo.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Mukuro Ikusaba</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/mukuro-ikusaba.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/mukuro-ikusaba.html</guid>
+      <description>Soldado Definitiva. Experta en combate y táctica militar con un pasado ligado a la organización Fenrir.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Sakura Ogami</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/sakura-ogami.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/sakura-ogami.html</guid>
+      <description>Artista Marcial Definitiva. Luchadora de fuerza extraordinaria, serena, honorable y protectora con sus compañeros.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Sayaka Maizono</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/sayaka-maizono.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/sayaka-maizono.html</guid>
+      <description>Ídolo Pop Definitiva. Cantante alegre y empática, antigua compañera de instituto de Makoto Naegi.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Toko Fukawa</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/toko-fukawa.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/toko-fukawa.html</guid>
+      <description>Escritora Definitiva. Novelista romántica de gran éxito, desconfiada, pesimista y con una compleja doble faceta.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+
+    <item>
+      <title>Yasuhiro Hagakure</title>
+      <link>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/yasuhiro-hagakure.html</link>
+      <guid>https://dwavee.github.io/Lenguaje_De_Marcas/Proyecto1/fichas/yasuhiro-hagakure.html</guid>
+      <description>Clarividente Definitivo. Adivino relajado y supersticioso cuyas predicciones aciertan al menos un treinta por ciento de las veces.</description>
+      <pubDate>Tue, 08 Dec 2026 20:27:00 +0100</pubDate>
+    </item>
+  </channel>
+</rss>
