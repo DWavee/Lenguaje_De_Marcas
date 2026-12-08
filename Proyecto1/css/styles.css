@@ -914,13 +914,10 @@ caption {
     transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
-#descripcion figure img:hover {
-    transform: scale(1.3);
-    transition: transform 0.35s ease;
-}
+
 
 #descripcion figure img:hover {
-    transform: scale(1.2) translateY(-8px);
+    transform: scale(1.2) translateY(-28px);
     transition: transform 0.35s ease;
     border-radius: 7.5px;
     box-shadow: 0 0 5px black;
@@ -1027,21 +1024,18 @@ caption {
 .ficha-informacion img {
     border: 2.5px solid var(--rosa-fuerte);
     border-radius: 10px;
-    transition: transform 0.4s ease;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
 .ficha-informacion img:hover {
-    transform: scale(1.01);
+    transform: scale(1.05) translateY(-28px);
     transition: transform 0.25s ease;
     box-shadow: 0px 0px 20px black;
-    transform: scale(1.05) translateY(-28px);
 }
 
 .ficha-informacion figcaption {
     font-weight: bold;
 }
-
-
 
 
 /*-------------------------------------------*/
