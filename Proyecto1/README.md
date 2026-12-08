@@ -57,3 +57,12 @@ Campos de cada personaje del JSON, con lo que significan para quien lee la web y
 ## Validación
 
 Las 22 páginas HTML (las cinco principales y las 17 fichas) pasan por el validador del W3C (validator.w3.org) sin errores.
+
+
+## Cierre
+
+En el repositorio tengo HTML5, CSS3 y JSON  y el canal de sindicación en XML, además de fotos y demás que acompañan a las páginas. En la práctica, el marcado HTML y el formato JSON siguen los estándares de W3C. CSS se rige por las especificaciones modulares del W3C, y el formato del canal de sindicación se apoya en la especificación, mientras que el mantenimiento de los datos y de los ficheros del sitio corre de mi cuenta en este repositorio. 
+
+Una decisión de marcado de mi web es el uso de `<time datetime="MM-DD">` para los cumpleaños sin año de los personajes y `<figure>` con `<figcaption>` para asociar cada imagen a su pie de foto. 
+En HTML 4.01 o XHTML 1.0 no existía un elemento específico para fechas ni una etiqueta nativa que vinculara semánticamente una imagen con su leyenda, por lo que había que recurrir a `<span>`, `<p>` o `<div>` con clases, y además en XHTML 1.0 era obligatorio cerrar explícitamente todas las etiquetas vacías y respetar reglas XML estrictas; con HTML5 se gana semántica nativa legible tanto por navegadores como por lectores de pantalla y un código más limpio y expresivo.
+
