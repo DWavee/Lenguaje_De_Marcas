@@ -380,8 +380,6 @@ header > a {
 
 }
 
-
-
 #personajes article:hover {
     transform: scale(1.1);
     transition: transform 0.25s ease;
@@ -891,6 +889,162 @@ caption {
 }
 
 /*-------------------------------------------*/
+/*Estilos Fichas*/
+#descripcion {
+    display: grid;
+    grid-template-columns: 1fr 250px;
+    align-items: center;
+    gap: var(--espacio);
+    max-width: 900px;
+    margin: 0 auto;
+    margin-bottom: 3rem;
+}
+
+
+#descripcion figure {
+    margin: 0;
+    margin-bottom: var(--espacio);
+}
+
+#descripcion figure img {
+    display: block;
+    width: 250px;
+    height: auto;
+    max-width: 100%;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+#descripcion figure img:hover {
+    transform: scale(1.3);
+    transition: transform 0.35s ease;
+}
+
+#descripcion figure img:hover {
+    transform: scale(1.2) translateY(-8px);
+    transition: transform 0.35s ease;
+    border-radius: 7.5px;
+    box-shadow: 0 0 5px black;
+    border: 1px solid var(--texto-modo-oscuro-bordes);
+    background-color: var(--fondo-tarjeta);
+}
+
+
+#descripcion h2 {
+    grid-column: 1 / -1; /*Hace que el título ocupe 2 espacios en columna, para que no se descuadre*/
+}
+
+#contenido {
+    margin: 2rem;
+}
+
+
+.ficha-informacion {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    align-items: center;
+}
+
+.ficha-informacion dl {
+    margin: 0;
+    padding: 0;
+}
+.ficha-informacion dt, .ficha-informacion dd {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+
+#descripcion, .ficha-informacion section {
+    background-color: var(--fondo-tarjeta);
+    border: 2.5px solid var(--rosa-fuerte);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(66, 6, 46, 0.15);
+}
+
+.ficha-informacion section h2, #descripcion h2{
+    margin-top: 0.5rem;
+}
+
+#gustos ul {
+    padding-left: 1.2rem;
+    margin-top: 0.3rem;
+    margin-bottom: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0 1rem;
+
+}
+
+#gustos li {
+    margin-bottom: 0.4rem;
+}
+
+#gustos h3 {
+    font-family: var(--fuente-texto);
+}
+
+#datos dt, #destino dt {
+    font-weight: bold;
+    padding: 0;
+    margin: 0.8rem 0 0.2rem;
+}
+
+#destino, #gustos {
+    font-size: 18px
+}
+
+#datos dd, #destino dd {
+    margin: 0 0 0.8rem;
+}
+
+#gustos:hover, #descripcion:hover, #destino:hover, #datos:hover {
+    transform: scale(1.05);
+    transition: transform 0.25s ease;
+    box-shadow: 0px 0px 20px var(--rosa);
+}
+
+
+.ficha-informacion figure {
+    grid-column: 1 / -1;
+    margin-inline: auto;
+    padding: var(--espacio);
+    background-color: var(--fondo-tarjeta);
+    border: 2.5px solid var(--rosa-fuerte);
+    border-radius: 10px;
+    padding-top: 2rem;
+    box-shadow: 0 4px 10px rgba(66, 6, 46, 0.15);
+    transition: transform 0.4s ease;
+}
+
+.ficha-informacion figure:hover {
+    transform: scale(1.05);
+    transition: transform 0.25s ease;
+    box-shadow: 0px 0px 20px var(--rosa);
+}
+
+.ficha-informacion img {
+    border: 2.5px solid var(--rosa-fuerte);
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+}
+
+.ficha-informacion img:hover {
+    transform: scale(1.01);
+    transition: transform 0.25s ease;
+    box-shadow: 0px 0px 20px black;
+    transform: scale(1.05) translateY(-28px);
+}
+
+.ficha-informacion figcaption {
+    font-weight: bold;
+}
+
+
+
+
+/*-------------------------------------------*/
 /*Footer*/
 footer {
     display: flex;
@@ -1122,6 +1276,47 @@ html {
     td {
         padding: 6px 5px;
     }
+
+#contenido {
+        margin: 1rem 0.5rem;
+    }
+
+    #descripcion {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    #descripcion figure {
+        margin-inline: auto;
+        max-width: 100%;
+    }
+
+    #descripcion figure img {
+        width: 100%;
+        max-width: 220px;
+        margin-inline: auto;
+    }
+
+    #descripcion figcaption,
+    .ficha-informacion figcaption {
+        overflow-wrap: anywhere;
+    }
+
+    .ficha-informacion {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .ficha-informacion section,
+    .ficha-informacion figure {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+
+
 }
 
 /*Tablet*/
