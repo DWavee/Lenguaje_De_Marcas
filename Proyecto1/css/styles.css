@@ -958,10 +958,12 @@ caption {
     border: 2.5px solid var(--rosa-fuerte);
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(66, 6, 46, 0.15);
+    color: black
 }
 
 .ficha-informacion section h2, #descripcion h2{
     margin-top: 0.5rem;
+    color: black
 }
 
 #gustos ul {
@@ -1035,6 +1037,7 @@ caption {
 
 .ficha-informacion figcaption {
     font-weight: bold;
+    color: black
 }
 
 
